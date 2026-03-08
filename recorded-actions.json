@@ -1,0 +1,372 @@
+{
+  "timestamp": "2026-01-30T06:39:12.587Z",
+  "baseUrl": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/",
+  "totalActions": 73,
+  "actions": [
+    {
+      "type": "pageload",
+      "url": "https://idcs-0051058952fd4713ab236037fbc7ebf4.identity.oraclecloud.com/oauth2/v1/authorize?response_mode=form_post&response_type=id_token&scope=openid&IDCS_CG_ENC_VER=v2&state=R495iERV9YdAWkLsG_9JMDVdm4VSEaxv5m4o40EYmvE&nonce=AqZBUndgwolChNY32pK0IJMvga7U6kEwEO2ZrV5oQwQ&IDCS_IS_CLOUDGATE=true&X-HOST-IDENTIFIER-NAME=fa-etit-saasfademo1.ds-fa.oraclepdemos.com%3A443&idcs_app_name=FAAppResource_11-13-26-01-0-00000_APPID&idcs_app_resource_url=https%3A%2F%2Ffa-etit-saasfademo1.ds-fa.oraclepdemos.com%3A443%2FfscmUI%2FadfAuthentication%3Flevel%3DFORM%26success_url%3D%252FfscmUI%252Ffaces%252FAtkHomePageWelcome%253F_afrLoop%253D2519501067047690%2526_afrWindowMode%253D0%2526_afrWindowId%253Dnull%2526_adf.ctrl-state%253Dof7c6y9mc_1%2526_afrFS%253D16%2526_afrMT%253Dscreen%2526_afrMFW%253D1280%2526_afrMFH%253D720%2526_afrMFDW%253D1280%2526_afrMFDH%253D720%2526_afrMFC%253D8%2526_afrMFCI%253D0%2526_afrMFM%253D0%2526_afrMFR%253D96%2526_afrMFG%253D0%2526_afrMFS%253D0%2526_afrMFO%253D0%2526_adf.no-new-window-redirect%253Dtrue&client_id=55808026783c4bb28dc65d32fcfbb1ef_APPID&IDCS_CG_ENC=true&enc=tSyfjDL7q5AgBAAA5gMAABAg5gMAAMwDAAAQAEDNYL4OEmhe21I50QQ-JOfIpMvIpmuEpgiNc9S31ToChOdDXQKl-xLnVNFOfJC-115M8QBiejVAiNY8cDjsi_tGzy7zQ-TSnj766ibmZYV29MOcOoZ8XA8IN3V_rWlGUHRr_YndzHRDj8_9sJHiOe9CtUWCQTHF9wlfyLS4oCBo8CMoXwKGOSfTPCZnvFdIm_36UWY92yrZS2jFlODCo4JRAS6zMSQxt8Fc-oiY1FMVY8MsbxarsBkmuyHqC_f8iaOXLu8Gb3rWBR2XpR8ReTDHgBRC_84jn4MOpJ4H1BoHTf3L1GHQhILk3YQeG377fcNXalagFpaf60qRGB3JEMObNKTLkWiJMr4jB0h5aG8W2tXQDLufTXzBSWc8NqPtot5xoM3_DirNvAG-JKXJpOouK60go1kI2doRbKsqjvL4FjktyY3t93NFdkmrAcXx6L9nOaXSddtbmcXHZHsMl1ihCzuxH6enj2Jm50oGSjAbyoUNMsqMKewvW3lXCXzDZwJgfokxG365V5q8mg9oZgRqrsaL32qTL8PAc-2V1aPWzzTru2b5bUt5JP1mSvn1bzadJuhhN0qzhQH2JAxNTRTdznilQJxQMcoOAoCLoIb0JaERwtu7du82UsNAwhGq58qs3TaLdz5L-VYCP0_k7jQp6e33Q2lL9GYfRtW_9f8KFJCLR5bVXIVqp0J-jMqc-ApkSpAkY0nCpLiupmkGarfwS42pnlDyO1hD7RFZK9m5m3DYuL38R2JL3O-uWckNnirGwwA2D6MrvZiwN3lyAIBjKPsrNcCQerB6Lll6Mj8uSaQpnSFe0_N3weGRduc6Begp3is27zTwvJgK-ccfOqFGGr-UpHGIkfYL4CSeSPF25bAxp28H-U2xIokSJlULUJ2p5TFtaTZnxgsZ_oUvJKUi0S94NaVML-PMQbfz-RPtFGNIyUjF8-5HVCq8vBv8j3xaBHmmxDdTOw_QQ8UtEyOjybkdYulxeh1gmrhWjCHYJriVYW3qsfdTFXPUVDT2VZAn0_8PjS958G7slCLiET4Pjnm9j1FJnGBagjWRSmAcQHqCVkh1IzqklRs-JO6g5nLZcvOzZRDZEiHHI2yF972cJd-6rgHxDTeKgT9-0RGcZM-hPZPYnx6e1EI3DEk86z6oY8YwUPF4whs3Rg3I3lNSz2bw6YR9M4mpPjlF--uX-QNEBxFeMEKn8622rwbs5AslIrJCL9yC_KdFwLbtmHTWJqH7lPSBApacgs7ZpnqlzgliVNRyMKDj-qp5VNtiruN-hnFfvSadYXYYsPBrGUt081UqbHf56qprifwlHer-0BgrD5e9XB2pYvzBoOLRQCiEtikSUXxjrmMTC4Iqh-1qxrRSI0FQ2_PFQJk",
+      "timestamp": "2026-01-30T06:36:58.814Z"
+    },
+    {
+      "type": "pageload",
+      "url": "https://idcs-0051058952fd4713ab236037fbc7ebf4.identity.oraclecloud.com/ui/v1/signin",
+      "timestamp": "2026-01-30T06:37:02.017Z"
+    },
+    {
+      "type": "pageload",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/AtkHomePageWelcome?_adf.ctrl-state=of7c6y9mc_1&_adf.no-new-window-redirect=true&_afrLoop=2519523237285005&_afrWindowMode=2&_afrWindowId=null&_afrFS=16&_afrMT=screen&_afrMFW=1280&_afrMFH=720&_afrMFDW=1280&_afrMFDH=720&_afrMFC=8&_afrMFCI=0&_afrMFM=0&_afrMFR=96&_afrMFG=0&_afrMFS=0&_afrMFO=0",
+      "timestamp": "2026-01-30T06:37:31.097Z"
+    },
+    {
+      "type": "console_error",
+      "text": "Refused to apply style from 'https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/BIProxy?cid=BIPresentationServer&RedirectURL=%2fanalytics-ws%2fres%2fv-qXPiFZdG5xg%2fs_Redwood%2fmaster%2fcustom.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled.",
+      "timestamp": "2026-01-30T06:37:34.235Z"
+    },
+    {
+      "type": "pageload",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FuseWelcome?_adf.ctrl-state=of7c6y9mc_5&fnd=%3B%3B%3B%3Bfalse%3B256%3B%3B%3B&_afrLoop=2519544541120933",
+      "timestamp": "2026-01-30T06:37:44.643Z"
+    },
+    {
+      "type": "pageload",
+      "url": "https://fa-etit-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/redwood/internalmobility/opportunitymarketplace/search",
+      "timestamp": "2026-01-30T06:37:51.728Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /oj undefined",
+      "timestamp": "2026-01-30T06:37:54.058Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /oj undefined",
+      "timestamp": "2026-01-30T06:37:54.061Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_opportunitymarketplaceUI service name: attachDocTracker",
+      "timestamp": "2026-01-30T06:37:55.045Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_opportunitymarketplaceUI service name: attachUpload",
+      "timestamp": "2026-01-30T06:37:55.046Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_opportunitymarketplaceUI service name: attachDocTracker",
+      "timestamp": "2026-01-30T06:37:57.777Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_opportunitymarketplaceUI service name: attachUpload",
+      "timestamp": "2026-01-30T06:37:57.777Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_opportunitymarketplaceUI service name: attachDocTracker",
+      "timestamp": "2026-01-30T06:37:58.839Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_opportunitymarketplaceUI service name: attachUpload",
+      "timestamp": "2026-01-30T06:37:58.839Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /oj the specified scroller must be an ancestor of the component",
+      "timestamp": "2026-01-30T06:38:06.614Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_opportunitymarketplaceUI service name: attachDocTracker",
+      "timestamp": "2026-01-30T06:38:06.832Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_opportunitymarketplaceUI service name: attachUpload",
+      "timestamp": "2026-01-30T06:38:06.832Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /oj [DYNUI][Business Rule][Setup] The type of property hidden for fields RecruitingJobRequisition.requisitionUseTypeForHow in metadata rule ##->main/default is invalid. It should be a boolean type. This attribute overlay will be ignored.",
+      "timestamp": "2026-01-30T06:38:07.959Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /oj [DYNUI][Business Rule][Setup] The type of property hidden for fields RecruitingJobRequisition.PositionId in metadata rule ##->main/default is invalid. It should be a boolean type. This attribute overlay will be ignored.",
+      "timestamp": "2026-01-30T06:38:07.960Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /oj [DYNUI][Business Rule][Setup] The type of property hidden for fields RecruitingJobRequisition.duplicateRequisitionId in metadata rule ##->main/default is invalid. It should be a boolean type. This attribute overlay will be ignored.",
+      "timestamp": "2026-01-30T06:38:07.960Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /oj [DYNUI][Business Rule][Setup] The type of property hidden for fields RecruitingJobRequisition.dragAndDropFiles in metadata rule ##->main/default is invalid. It should be a boolean type. This attribute overlay will be ignored.",
+      "timestamp": "2026-01-30T06:38:07.960Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /oj [DYNUI][Business Rule][Setup] The type of property hidden for fields RecruitingJobRequisition.uRL in metadata rule ##->main/default is invalid. It should be a boolean type. This attribute overlay will be ignored.",
+      "timestamp": "2026-01-30T06:38:07.961Z"
+    },
+    {
+      "type": "console_error",
+      "text": "Error: A fragment name was not provided. This is required in order to load and render a fragment. Check the configuration of the oj-vb-fragment CCA!\n    at new <anonymous> (https://static.oracle.com/cdn/vb/2510.1.0/visual-runtime.js:6:465031)\n    at Object.CreateComponent (https://static.oracle.com/cdn/spectra-ui/oj-sp/2601.1.0/oj-sp-unified-redwood-platform-base-bundle-1.js:555:2820)\n    at n (https://static.oracle.com/cdn/spectra-ui/oj-sp/2601.1.0/oj-sp-unified-redwood-platform-base-bundle-1.js:385:7130)\n    at https://static.oracle.com/cdn/spectra-ui/oj-sp/2601.1.0/oj-sp-unified-redwood-platform-base-bundle-1.js:185:10908\n    at a.invoke (https://static.oracle.com/cdn/trace/10.3.3/otel/oracle-otel-client-fusion.vendors.min.js:2:6599)\n    at i.run (https://static.oracle.com/cdn/trace/10.3.3/otel/oracle-otel-client-fusion.vendors.min.js:2:1888)\n    at https://static.oracle.com/cdn/trace/10.3.3/otel/oracle-otel-client-fusion.vendors.min.js:2:26673\n    at a.invokeTask (https://static.oracle.com/cdn/trace/10.3.3/otel/oracle-otel-client-fusion.vendors.min.js:2:7217)\n    at i.runTask (https://static.oracle.com/cdn/trace/10.3.3/otel/oracle-otel-client-fusion.vendors.min.js:2:2528)\n    at g (https://static.oracle.com/cdn/trace/10.3.3/otel/oracle-otel-client-fusion.vendors.min.js:2:9255)",
+      "timestamp": "2026-01-30T06:38:08.985Z"
+    },
+    {
+      "type": "console_error",
+      "text": "Unhandled Promise rejection:  undefined",
+      "timestamp": "2026-01-30T06:38:08.986Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /oj [DYNUI][Business Rule][Setup] The type of property hidden for fields RecruitingJobRequisition.requisitionUseTypeForHow in metadata rule ##->main/default is invalid. It should be a boolean type. This attribute overlay will be ignored.",
+      "timestamp": "2026-01-30T06:38:09.844Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /oj [DYNUI][Business Rule][Setup] The type of property hidden for fields RecruitingJobRequisition.PositionId in metadata rule ##->main/default is invalid. It should be a boolean type. This attribute overlay will be ignored.",
+      "timestamp": "2026-01-30T06:38:09.844Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /oj [DYNUI][Business Rule][Setup] The type of property hidden for fields RecruitingJobRequisition.duplicateRequisitionId in metadata rule ##->main/default is invalid. It should be a boolean type. This attribute overlay will be ignored.",
+      "timestamp": "2026-01-30T06:38:09.845Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /oj [DYNUI][Business Rule][Setup] The type of property hidden for fields RecruitingJobRequisition.dragAndDropFiles in metadata rule ##->main/default is invalid. It should be a boolean type. This attribute overlay will be ignored.",
+      "timestamp": "2026-01-30T06:38:09.846Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /oj [DYNUI][Business Rule][Setup] The type of property hidden for fields RecruitingJobRequisition.uRL in metadata rule ##->main/default is invalid. It should be a boolean type. This attribute overlay will be ignored.",
+      "timestamp": "2026-01-30T06:38:09.846Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_opportunitymarketplaceUI service name: attachDocTracker",
+      "timestamp": "2026-01-30T06:38:16.833Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_opportunitymarketplaceUI service name: attachUpload",
+      "timestamp": "2026-01-30T06:38:16.834Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_opportunitymarketplaceUI service name: attachDocTracker",
+      "timestamp": "2026-01-30T06:38:16.855Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_opportunitymarketplaceUI service name: attachUpload",
+      "timestamp": "2026-01-30T06:38:16.856Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_rwd_platform_commonUI service name: notifications",
+      "timestamp": "2026-01-30T06:38:16.863Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachDocTracker",
+      "timestamp": "2026-01-30T06:38:16.908Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachCategory",
+      "timestamp": "2026-01-30T06:38:16.910Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachDocTracker",
+      "timestamp": "2026-01-30T06:38:16.911Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachCategory",
+      "timestamp": "2026-01-30T06:38:16.911Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachUpload",
+      "timestamp": "2026-01-30T06:38:16.911Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachDocTracker",
+      "timestamp": "2026-01-30T06:38:16.916Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachCategory",
+      "timestamp": "2026-01-30T06:38:16.916Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachUpload",
+      "timestamp": "2026-01-30T06:38:16.916Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachDocTracker",
+      "timestamp": "2026-01-30T06:38:16.917Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachCategory",
+      "timestamp": "2026-01-30T06:38:16.917Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachUpload",
+      "timestamp": "2026-01-30T06:38:16.917Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachDocTracker",
+      "timestamp": "2026-01-30T06:38:16.917Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachCategory",
+      "timestamp": "2026-01-30T06:38:16.917Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachUpload",
+      "timestamp": "2026-01-30T06:38:16.918Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachUpload",
+      "timestamp": "2026-01-30T06:38:16.928Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachDocTracker",
+      "timestamp": "2026-01-30T06:38:16.938Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachCategory",
+      "timestamp": "2026-01-30T06:38:16.940Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachUpload",
+      "timestamp": "2026-01-30T06:38:16.940Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachDocTracker",
+      "timestamp": "2026-01-30T06:38:16.940Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachCategory",
+      "timestamp": "2026-01-30T06:38:16.940Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachUpload",
+      "timestamp": "2026-01-30T06:38:16.942Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachDocTracker",
+      "timestamp": "2026-01-30T06:38:16.942Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachCategory",
+      "timestamp": "2026-01-30T06:38:16.942Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachUpload",
+      "timestamp": "2026-01-30T06:38:16.943Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachDocTracker",
+      "timestamp": "2026-01-30T06:38:16.943Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachCategory",
+      "timestamp": "2026-01-30T06:38:16.943Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachUpload",
+      "timestamp": "2026-01-30T06:38:16.943Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachDocTracker",
+      "timestamp": "2026-01-30T06:38:16.943Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachCategory",
+      "timestamp": "2026-01-30T06:38:16.945Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_hiringUI service name: attachUpload",
+      "timestamp": "2026-01-30T06:38:16.945Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_centralcomponentspublicUI service name: attachDocTracker",
+      "timestamp": "2026-01-30T06:38:16.951Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/private/urlMapper Service connections should not include \"Accept\" header in the server declaration. If required, the \"Accept\" header should be under the \"paths\" element. extension: oracle_hcm_centralcomponentspublicUI service name: attachUpload",
+      "timestamp": "2026-01-30T06:38:16.952Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /oj A new value obtained for property-JobRequisitionCreationSource , fromJob. But this was previously changed by the user to,undefined",
+      "timestamp": "2026-01-30T06:38:27.111Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /oj [DYNUI][Business Rule][Setup] The type of property hidden for fields RecruitingJobRequisition.requisitionUseTypeForHow in metadata rule ##->main/default is invalid. It should be a boolean type. This attribute overlay will be ignored.",
+      "timestamp": "2026-01-30T06:39:01.857Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /oj [DYNUI][Business Rule][Setup] The type of property hidden for fields RecruitingJobRequisition.PositionId in metadata rule ##->main/default is invalid. It should be a boolean type. This attribute overlay will be ignored.",
+      "timestamp": "2026-01-30T06:39:01.860Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /oj [DYNUI][Business Rule][Setup] The type of property hidden for fields RecruitingJobRequisition.duplicateRequisitionId in metadata rule ##->main/default is invalid. It should be a boolean type. This attribute overlay will be ignored.",
+      "timestamp": "2026-01-30T06:39:01.860Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /oj [DYNUI][Business Rule][Setup] The type of property hidden for fields RecruitingJobRequisition.dragAndDropFiles in metadata rule ##->main/default is invalid. It should be a boolean type. This attribute overlay will be ignored.",
+      "timestamp": "2026-01-30T06:39:01.861Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /oj [DYNUI][Business Rule][Setup] The type of property hidden for fields RecruitingJobRequisition.uRL in metadata rule ##->main/default is invalid. It should be a boolean type. This attribute overlay will be ignored.",
+      "timestamp": "2026-01-30T06:39:01.861Z"
+    },
+    {
+      "type": "console_error",
+      "text": "%c[VB (%s), %s]: background-color: #EB2A64; color: white ERROR /vb/scope Error calculating initial value of variable validatePayload of undefined Error: Cannot assign a primitive value to a target with 'object' type.\n    at r.pickRecursive (https://static.oracle.com/cdn/vb/2510.1.0/visual-runtime.js:6:226583)\n    at https://static.oracle.com/cdn/vb/2510.1.0/visual-runtime.js:6:227067\n    at Array.forEach (<anonymous>)\n    at r.pickRecursive (https://static.oracle.com/cdn/vb/2510.1.0/visual-runtime.js:6:227002)\n    at https://static.oracle.com/cdn/vb/2510.1.0/visual-runtime.js:6:226388\n    at Array.reduce (<anonymous>)\n    at r.pick (https://static.oracle.com/cdn/vb/2510.1.0/visual-runtime.js:6:226368)\n    at r.coerceType (https://static.oracle.com/cdn/vb/2510.1.0/visual-runtime.js:6:227558)\n    at h.calculateInitialValue (https://static.oracle.com/cdn/vb/2510.1.0/visual-runtime.js:6:270415)\n    at h.createVariable (https://static.oracle.com/cdn/vb/2510.1.0/visual-runtime.js:6:269005)",
+      "timestamp": "2026-01-30T06:39:03.300Z"
+    }
+  ]
+}

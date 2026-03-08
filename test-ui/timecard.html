@@ -1,0 +1,245 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Timecard Test UI</title>
+  <style>body{font-family:Arial;padding:20px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:8px;text-align:center} .leave{background:#f9d6d5} .holiday{background:#e0f7fa}</style>
+</head>
+<body>
+  <h1>Timesheet - Week of <span id="week">2025-09-29</span></h1>
+  <div>
+    <label>Employee: <span id="employee">Test Employee</span></label>
+    <label style="margin-left:20px">Submitted: <input type="checkbox" id="submitted"/></label>
+  </div>
+
+  <div style="margin-top:12px;margin-bottom:8px;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+    <button id="addRow">+ Add Allocation</button>
+    <button id="fillSample">Load Sample Scenario</button>
+    <button id="loadScenario1">Scenario 1: Basic</button>
+    <button id="loadScenario2">Scenario 2: 3-way Split</button>
+    <button id="loadScenario3">Scenario 3: Edge Case</button>
+    <button id="loadScenario4">Scenario 4: Complex</button>
+    <button id="submit">Submit</button>
+  </div>
+
+  <table id="timecard" aria-label="Timesheet table">
+    <thead>
+      <tr>
+        <th style="width:240px">Project</th>
+        <th style="width:220px">Task</th>
+        <th>Mon<br/><small>29</small></th>
+        <th>Tue<br/><small>30</small></th>
+        <th>Wed<br/><small>31</small></th>
+        <th>Thu<br/><small>1</small></th>
+        <th>Fri<br/><small>2</small></th>
+        <th>Sat<br/><small>3</small></th>
+        <th>Sun<br/><small>4</small></th>
+        <th style="width:90px">Total Hours</th>
+        <th style="width:120px">Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- rows inserted by script -->
+    </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="2" style="text-align:right;font-weight:bold">Total Hours</td>
+        <td class="day-total">0</td>
+        <td class="day-total">0</td>
+        <td class="day-total">0</td>
+        <td class="day-total">0</td>
+        <td class="day-total">0</td>
+        <td class="day-total">0</td>
+        <td class="day-total">0</td>
+        <td id="overall-total">0</td>
+        <td></td>
+      </tr>
+    </tfoot>
+  </table>
+  <script>
+  const days=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+
+  const PROJECTS = [
+    'Administrative','BG4-BU2-Oracle','Project C','Unassigned'
+  ];
+  const TASKS = ['Regular Task','Fixed Holiday','Time Off'];
+
+  function createSelect(options, value){
+    const sel = document.createElement('select');
+    for (const o of options) { const opt = document.createElement('option'); opt.value = o; opt.innerText = o; sel.appendChild(opt); }
+    if (value) sel.value = value;
+    return sel;
+  }
+
+  function addRow(data = {}){
+    const tbody = document.querySelector('#timecard tbody');
+    const tr = document.createElement('tr');
+
+    // Project cell
+    const projectCell = document.createElement('td');
+    const projectSel = createSelect(PROJECTS, data.project || PROJECTS[0]);
+    projectSel.setAttribute('aria-label','Project');
+    projectCell.appendChild(projectSel);
+
+    // Task cell
+    const taskCell = document.createElement('td');
+    const taskSel = createSelect(TASKS, data.task || TASKS[0]);
+    taskSel.setAttribute('aria-label','Task');
+    taskCell.appendChild(taskSel);
+
+    tr.appendChild(projectCell);
+    tr.appendChild(taskCell);
+
+    // Day cells
+    for (let i=0;i<7;i++){
+      const td = document.createElement('td');
+      const input = document.createElement('input');
+      input.type='number'; input.min=0; input.max=24; input.step=0.01; input.value=(data.days && data.days[i])?data.days[i]:0;
+      input.className='hours-input';
+      input.style.width='64px';
+      td.appendChild(input);
+      tr.appendChild(td);
+    }
+
+    // Total hours
+    const totalCell = document.createElement('td'); totalCell.className='row-total'; totalCell.innerText='0'; tr.appendChild(totalCell);
+
+    // Actions
+    const actions = document.createElement('td');
+    const del = document.createElement('button'); del.innerText='Delete'; del.addEventListener('click',()=>{ tr.remove(); computeTotals(); });
+    const copy = document.createElement('button'); copy.innerText='Copy'; copy.style.marginLeft='6px'; copy.addEventListener('click',()=>{
+      const daysArr = Array.from(tr.querySelectorAll('.hours-input')).map(i=>parseFloat(i.value||0));
+      addRow({project: projectSel.value, task: taskSel.value, days: daysArr}); computeTotals();
+    });
+    actions.appendChild(copy); actions.appendChild(del);
+    tr.appendChild(actions);
+
+    // listeners
+    tr.querySelectorAll('.hours-input').forEach(inp=>inp.addEventListener('input',()=>computeTotals()));
+    taskSel.addEventListener('change',()=>{
+      // if Time Off or Fixed Holiday, apply styling and optionally lock fields
+      const status = taskSel.value;
+      if (status === 'Time Off'){
+        tr.classList.add('leave');
+        tr.querySelectorAll('.hours-input').forEach((inp,i)=>{ inp.value = (i===2||i===4)?9:0; inp.disabled = true; });
+      } else if (status === 'Fixed Holiday'){
+        tr.classList.add('holiday');
+        tr.querySelectorAll('.hours-input').forEach((inp,i)=>{ inp.value = (i===3)?9:0; inp.disabled = true; });
+      } else {
+        tr.classList.remove('leave'); tr.classList.remove('holiday'); tr.querySelectorAll('.hours-input').forEach(inp=>{ inp.disabled=false; });
+      }
+      computeTotals();
+    });
+
+    tbody.appendChild(tr);
+    computeTotals();
+    return tr;
+  }
+
+  function computeTotals(){
+    // per-row totals
+    document.querySelectorAll('#timecard tbody tr').forEach(tr=>{
+      const sum = Array.from(tr.querySelectorAll('.hours-input')).reduce((s,i)=>s+Number(i.value||0),0);
+      tr.querySelector('.row-total').innerText = sum;
+    });
+    // per-day totals
+    for (let c=0;c<7;c++){
+      const cell = document.querySelectorAll('#timecard tbody tr');
+      let sum=0; Array.from(cell).forEach(tr=>{ const val = Number(tr.querySelectorAll('.hours-input')[c].value||0); sum+=val; });
+      document.querySelectorAll('.day-total')[c].innerText = sum;
+    }
+    // overall total
+    const overall = Array.from(document.querySelectorAll('#timecard tbody .row-total')).reduce((s,td)=>s+Number(td.innerText||0),0);
+    document.getElementById('overall-total').innerText = overall;
+  }
+
+  // sample scenario matching screenshot
+  const sampleRows = [
+    { project: 'Administrative', task: 'Fixed Holiday', days: [0,0,0,9,0,0,0] },
+    { project: 'BG4-BU2-Oracle', task: 'Regular Task', days: [9,9,0,0,0,0,0] },
+    { project: 'Administrative', task: 'Time Off', days: [0,0,9,0,9,0,0] }
+  ];
+
+  // Scenario 1: Basic (original)
+  const scenario1 = [
+    { project: 'Administrative', task: 'Fixed Holiday', days: [0,0,0,9,0,0,0] },
+    { project: 'BG4-BU2-Oracle', task: 'Regular Task', days: [9,9,0,0,0,0,0] },
+    { project: 'Administrative', task: 'Time Off', days: [0,0,9,0,9,0,0] }
+  ];
+
+  // Scenario 2: Three-way split on multiple days (hard allocation logic)
+  // Mon: 3h ProjectA + 3h ProjectB + 3h ProjectC = 9h (33.33% each)
+  // Tue: 4.5h ProjectA + 2.25h ProjectB + 2.25h ProjectC = 9h (50%, 25%, 25%)
+  // Wed: Leave, Thu: Holiday, Fri: 6h ProjectC + 3h ProjectB = 9h (66.67%, 33.33%)
+  // Sat: 9h ProjectA, Sun: 0 (unallocated)
+  const scenario2 = [
+    { project: 'Administrative', task: 'Regular Task', days: [3, 4.5, 0, 0, 0, 9, 0] },
+    { project: 'BG4-BU2-Oracle', task: 'Regular Task', days: [3, 2.25, 0, 0, 3, 0, 0] },
+    { project: 'Project C', task: 'Regular Task', days: [3, 2.25, 0, 0, 6, 0, 0] },
+    { project: 'Unassigned', task: 'Time Off', days: [0, 0, 9, 0, 0, 0, 0] },
+    { project: 'Unassigned', task: 'Fixed Holiday', days: [0, 0, 0, 9, 0, 0, 0] }
+  ];
+
+  // Scenario 3: Edge case - uneven allocations and mid-week changes
+  // Mon: 5.5h ProjectA + 3.5h ProjectB = 9h
+  // Tue: Leave (9h)
+  // Wed: 6h ProjectA (unallocated 3h)
+  // Thu: Holiday (9h)
+  // Fri: 2h ProjectA + 3h ProjectB + 4h ProjectC = 9h
+  // Sat/Sun: 0
+  const scenario3 = [
+    { project: 'Administrative', task: 'Regular Task', days: [5.5, 0, 6, 0, 2, 0, 0] },
+    { project: 'BG4-BU2-Oracle', task: 'Regular Task', days: [3.5, 0, 0, 0, 3, 0, 0] },
+    { project: 'Project C', task: 'Regular Task', days: [0, 0, 0, 0, 4, 0, 0] },
+    { project: 'Administrative', task: 'Time Off', days: [0, 9, 0, 0, 0, 0, 0] },
+    { project: 'Unassigned', task: 'Fixed Holiday', days: [0, 0, 0, 9, 0, 0, 0] }
+  ];
+
+  // Scenario 4: Complex - overlapping leaves, fractional splits, multiple projects per day
+  // Mon: 2.25h A + 2.25h B + 2.25h C + 2.25h D = 9h (25% each, 4-way split)
+  // Tue: 9h Leave
+  // Wed: 4.5h A + 4.5h C = 9h (50% each)
+  // Thu: Holiday (9h)
+  // Fri: 3.6h A + 3.6h B + 1.8h C = 9h (40%, 40%, 20%)
+  // Sat: 9h B
+  // Sun: Leave (9h)
+  const scenario4 = [
+    { project: 'Administrative', task: 'Regular Task', days: [2.25, 0, 4.5, 0, 3.6, 0, 0] },
+    { project: 'BG4-BU2-Oracle', task: 'Regular Task', days: [2.25, 0, 0, 0, 3.6, 9, 0] },
+    { project: 'Project C', task: 'Regular Task', days: [2.25, 0, 4.5, 0, 1.8, 0, 0] },
+    { project: 'Unassigned', task: 'Regular Task', days: [2.25, 0, 0, 0, 0, 0, 0] },
+    { project: 'Administrative', task: 'Time Off', days: [0, 9, 0, 0, 0, 0, 9] },
+    { project: 'Unassigned', task: 'Fixed Holiday', days: [0, 0, 0, 9, 0, 0, 0] }
+  ];
+
+  document.getElementById('fillSample').addEventListener('click', ()=>{
+    document.querySelector('#timecard tbody').innerHTML='';
+    sampleRows.forEach(r=>addRow(r));
+  });
+  document.getElementById('loadScenario1').addEventListener('click', ()=>{
+    document.querySelector('#timecard tbody').innerHTML='';
+    scenario1.forEach(r=>addRow(r));
+  });
+  document.getElementById('loadScenario2').addEventListener('click', ()=>{
+    document.querySelector('#timecard tbody').innerHTML='';
+    scenario2.forEach(r=>addRow(r));
+  });
+  document.getElementById('loadScenario3').addEventListener('click', ()=>{
+    document.querySelector('#timecard tbody').innerHTML='';
+    scenario3.forEach(r=>addRow(r));
+  });
+  document.getElementById('loadScenario4').addEventListener('click', ()=>{
+    document.querySelector('#timecard tbody').innerHTML='';
+    scenario4.forEach(r=>addRow(r));
+  });
+  document.getElementById('addRow').addEventListener('click', ()=>addRow());
+
+  // default: load sample
+  document.getElementById('fillSample').click();
+
+  document.getElementById('submit').addEventListener('click', ()=>{
+    alert('Submitted (UI-only)');
+  });
+  </script>
+</body>
+</html>
